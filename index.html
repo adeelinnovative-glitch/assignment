@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let eng= parseInt(prompt("Enter your English Marks"))
+        isl= parseInt(prompt("Enter your Islamiat Marks"))
+        comp= parseInt(prompt("Enter your Computer Marks"))
+        totalmarks = eng+isl+comp
+        percentage = (totalmarks/300)*100    
+
+        
+            
+            if (percentage>=90) {
+                
+                document.write("A+ Grade")
+                
+            } else if (percentage>=80){
+                document.write("A grade")
+            } 
+            else if (percentage>=70){
+                document.write("B grade")
+            } else if (percentage>=60){
+                document.write("C grade")
+            } else if (percentage>=50){
+                document.write("D grade")
+            } 
+             else {
+                document.write("Fail :(")
+            }
+        
+    </script>
+</body>
+</html>
